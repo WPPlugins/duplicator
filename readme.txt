@@ -1,80 +1,45 @@
-=== Duplicator - WordPress Migration Plugin ===
-Contributors: corylamleorg, bobriley
+=== Plugin Name ===
+Contributors: Cory Lamle
 Donate link: www.lifeinthegrid.com/partner
-Tags: migration, backup, restore, move, migrate, duplicate, transfer, clone, automate, copy site
-Requires at least: 4.0
-Tested up to: 4.8
-Stable tag: 1.2.10
+Tags: backup, restore, move, migrate, localhost, synchronize, duplicate, clone, automate, niche  
+Requires at least: 3.4
+Tested up to: 3.5.1
+Stable tag: 0.4.6
 License: GPLv2
 
-WordPress migration and backups are much easier with Duplicator! Clone, backup, move and transfer an entire site from one location to another. 
+Duplicate, clone, backup, move and transfer an entire site from one location to another.
+
 
 == Description ==
 
-> Duplicator gives WordPress users the ability to migrate, copy, move or clone a site from one location to another and also serves as a simple backup utility. Duplicator handles both serialized and base64 serialized string replacement.  WordPress migration and WordPress backups are easily handled by this plugin.
+The Duplicator plugin gives Wordpress Administrators and Developers the ability to migrate/clone a site from one location to another location.  First create a package, download it and install.  No need to change your settings and re-run import/export scripts. The plugin also serves as a simple backup utility.    The Duplicator also supports both serialized and base64 serialized string replacement.
 
-For complete details visit [snapcreek.com](https://snapcreek.com/duplicator/?utm_source=duplicator_free&utm_medium=wp_org&utm_content=desc_details&utm_campaign=duplicator_free).  
+A Quick Overview:
+http://www.youtube.com/watch?v=nyHNV6D2w2c
 
-= Quick Video Demo =
-http://www.youtube.com/watch?v=yZ7pHmR9JC8
+DISCLAIMER: This plugin has been heavily tested, however it does require above average technical knowledge.  Please use it at your own risk and do not forget to back up your files and databases beforehand.  If you consider yourself a WordPress newbie please seek assistance from your system administrator when using this plugin.  Please do not attempt to use the plugin if you're new to WordPress or have a limited technical background.
 
-= Overview =
-Duplicator enables you to:
+DEVELOPERS: This tool is great for pulling a production site down onto your local machine for testing and validation. It also works great for developing locally and then pushing up to a production server for a first time site release.
 
-* Move, migrate or clone a WordPress site between domains or hosts
-* Pull down a live site to localhost for development
-* Manually backup a WordPress site or parts of a site
-* Duplicate a live site to a staging area or vice versa
-* Bundle up an entire WordPress site for easy reuse or distribution
-* Perform a full WordPress migration without struggling with messy import/export sql scripts
+NOTE: This project is currently in Beta, the underlying logic to perform all these migration tasks is quite involved. It's impossible to know how each system is setup; this is why your feedback is important to us.  Thanks for helping us to make WordPress the best blogging platform in the world.
 
-= Migrate WordPress and Run WordPress Backups =
-Duplicator creates a package that bundles all the site's plugins, themes, content, database and WordPress files into a simple zip file called a package. This package can then be used to easily migrate a WordPress site to any location you wish.  Move on the same server, across servers and pretty much any location a WordPress site can be hosted.  *WordPress is not required for installation* since the package contains all site files.
+For complete details see: 
+[lifeinthegrid.com](http://lifeinthegrid.com/) 
 
-= Improve Your Workflow with Pre-Bundled Sites =
-Duplicator lets you make your own pre-configured sites to eliminate rework.  Instead of manually configuring your favorite theme, set of plugins or content over and over, now just configure a single site and bundle it up into a Duplicator package. Once you have the bundled site, you can migrate the WordPress site over and over to different locations to instantly create many pre-configured sites! 
+Contributors:
+<li>[Paal Joachim Romdahl](http://www.easywebdesigntutorials.com)</li>
+<li>Jonathan Foote</li>
+<li>Tomas Gurny</li>
+<li>Aaron Crawford</li>
 
-= Duplicator Pro =
-Duplicator Pro takes Duplicator to the next level with features you'll really appreciate, such as:
 
-* Scheduled backups
-* Cloud Storage to Dropbox, Google Drive, Amazon S3 and FTP
-* Multi-threaded to support larger web sites &amp; databases
-* Migrate an entire multisite WordPress network in one shot
-* Install a multisite subsite as a new standalone website
-* Database and user creation *in the installer* with cPanel API
-* Connect to cPanel directly from installer
-* Email notifications
-* Professional support
-* ... and much more!
-
-Check out [Duplicator Pro](https://snapcreek.com/duplicator/?utm_source=duplicator_free&utm_medium=wp_org&utm_content=wpo_premium&utm_campaign=duplicator_pro) today!
-
-= Please Note =
-The underlying logic to backup WordPress, move WordPress and transfer WordPress are complex and it's impossible to know how each system is setup; this is why your feedback is important to us.  Thanks for helping us to make WordPress the best blogging platform in the world.
-
-= Disclaimer =
-This plugin does require some technical knowledge.  If you plan to migrate WordPress or backup WordPress please use it at your own risk and don't forget to back up your files and databases beforehand. If you need to move or backup WordPress and would like additional help please visit the Duplicator [resources section](https://snapcreek.com/duplicator/docs/faqs-tech?utm_source=duplicator_free&utm_medium=wp_org&utm_content=free_disclaimer&utm_campaign=duplicator_free#faq-resource-030-q) .
-
-= Active Contributors =
-<li>[Paal Joachim Romdahl](http://www.easywebdesigntutorials.com) (Training)</li>
+Localization:
 <li>[Hans-M. Herbrand](http://www.web266.de) (German) </li>
-<li>[Nicolas Richer](http://nicolasricher.fr) (French)</li>
+<li>[Emilio De Fez](http://www.canaryas.com) (Spanish) </li>
 
-== Screenshots ==
- 
-1. Main Interface for all Packages
-2. Create Package Step 1
-3. Create Package Step 2
-4. Build Process
-5. Installer Screen
 
-== Frequently Asked Questions ==
+== Installation ==
 
-= Does Duplicator have a knowledge base or FAQ? =
-Yes. Please see [all documents](https://snapcreek.com/duplicator/docs/?utm_source=duplicator_free&utm_medium=wp_org&utm_content=faq_docs&utm_campaign=duplicator_free) at snapcreek.com.
-
-= Installation Instructions =
 1. Upload `duplicator` folder to the `/wp-content/plugins/` directory
 2. Activate the plugin through the 'Plugins' menu in WordPress
 3. Click on the Duplicator link from the main menu
@@ -82,24 +47,57 @@ Yes. Please see [all documents](https://snapcreek.com/duplicator/docs/?utm_sourc
 
 The Duplicator requires php 5.3 or higher.
 
+== Frequently Asked Questions ==
 
-= Are there any videos I can watch? =
-Yes.  Please see the [video section](https://snapcreek.com/duplicator/docs/faqs-tech?utm_source=duplicator_free&utm_medium=wp_org&utm_content=faq_videos&utm_campaign=duplicator_free#faq-resource-070-q) on the FAQ.
+= I'm having issues getting the plugin to work what should I do? =
 
-= Is this plugin compatible with WordPress multisite (MU)? =
-Duplicator isn't, however [Duplicator Pro](https://snapcreek.com/duplicator/?utm_source=duplicator_free&utm_medium=wp_org&utm_content=faq_dpro_multisiteinfo&utm_campaign=duplicator_pro) supports full multisite network migrations/backups and also can install a multisite subsite as a standalone site.
+See the [FAQs](http://lifeinthegrid.com/duplicator-faq) page for a detailed rundown of common issues
 
-= Where can I get more help and support for this plugin? =
-Visit the [Duplicator support](https://snapcreek.com/duplicator/docs/faqs-tech?utm_source=duplicator_free&utm_medium=wp_org&utm_content=faq_support&utm_campaign=duplicator_free#faq-resource-030-q) section at snapcreek.com
 
+= Where can I get more information and support for this plugin? =
+
+Visit the [Duplicator Page](http://lifeinthegrid.com/duplicator) at lifeinthegrid.com
+
+
+= Can I test this in a non-production environment? =
+
+Yes. Put WordPress on [your computer](http://lifeinthegrid.com/xampp) by watching the video below.
+
+http://www.youtube.com/watch?v=-hF7FbTQIkk
+
+= Is this plugin compatible with WordPress Multi-Site (MU)? =
+
+No.  Hopefully in future versions we will support MU
+
+
+== Screenshots ==
+ 
+1. The main interface used to create and manage packages
+2. The systems check dialog, used to validate a server
+3. The installer screen used to install a packaged instance
+ 
 
 == Changelog ==
 
 Please see the following url:
-[https://snapcreek.com/duplicator/docs/changelog?lite](https://snapcreek.com/duplicator/docs/changelog?lite&utm_source=duplicator_free&utm_medium=wp_org&utm_content=changelog_support&utm_campaign=duplicator_free)
+http://lifeinthegrid.com/duplicator-log
+
 
 
 
 == Upgrade Notice ==
 
 Please use our ticketing system when submitting your logs.  Please do not post to the forums.
+
+
+
+
+
+
+
+
+
+
+
+
+
